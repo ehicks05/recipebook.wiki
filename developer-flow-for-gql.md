@@ -80,7 +80,7 @@ mutation createComment($input: createCommentInput) {
 
 4. on FE, run npm run generate. This does a few things. First, it introspects your locally running BE to see what the overall gql schema is. I think it then generates typing information for the FE. Then it takes the FE gql queries you wrote, like in step 3, and generates apollo hooks.
 
-5. Then in your components you can write shit like this from https://github.com/ehicks05/arc-frontend/blob/b4f400beffac7e88242e76cb35078a09f1f11ad4/src/components/CommentCreateForm.js:
+5. Then in your components you can write lovely queries like this from https://github.com/ehicks05/arc-frontend/blob/b4f400beffac7e88242e76cb35078a09f1f11ad4/src/components/CommentCreateForm.js:
 
 ```
     await createComment({
